@@ -11,7 +11,7 @@
 ## Files
 | Name | Attributes | Description |
 |------|------------|-------------|
-| WaitForFile | File: path to File, TimeOut: ms to wait for file, Interval: ms | wait for a file to appear |
+| WaitForFile | **File**: path to File, **TimeOut**: ms to wait for file, **Interval**: ms | wait for a file to appear |
 
 ## WireMock
 
