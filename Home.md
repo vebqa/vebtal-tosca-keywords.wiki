@@ -14,6 +14,10 @@
 | WaitForFile | **File**: path to File, **TimeOut**: ms to wait for file, **Interval**: ms | wait for a file to appear |
 | IdentifyFileWithPattern | **Path**: Folder path to File, **Pattern**: This parameter can contain a combination of valid literal path and wildcard (* and ?) characters, **Buffer**: Buffer Name | Save the file name(with path) which matches the given pattern in buffer |
 
+## TDM
+
+## Buffer Management
+
 ## WireMock
 
 
