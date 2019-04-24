@@ -4,7 +4,7 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| StartVebtal |||
+| StartVebtal | **Arguments**: <br> **Directory**: <br> **Path**: <br> **ExitCode**: <br> **StandardOutputFile**: <br> **TimeoutForExit**: <br> **WaitForExit**: ||
 
 ### Selenese
 
@@ -98,4 +98,4 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| StartJava | **Arguments**: <br> **Directory**: <br> **Path**: <br> **ExitCode**: <br> **StandardOutputFile**: <br> **TimeoutForExit**: <br> **WaitForExit**: <br>||
+| StartJava | **Arguments**: <br> **Directory**: <br> **Path**: <br> **ExitCode**: <br> **StandardOutputFile**: <br> **TimeoutForExit**: <br> **WaitForExit**: ||
