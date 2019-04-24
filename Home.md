@@ -54,7 +54,7 @@
 |------|------------|-------------|
 | WaitForFile | **File**: path to File <br> **TimeOut**: ms to wait for file <br> **Interval**: ms | wait for a file to appear |
 | IdentifyFileWithPattern | **Path**: Folder path to File <br> **Pattern**: This parameter can contain a combination of valid literal path and wildcard (* and ?) characters <br> **Buffer**: Buffer Name | Save the file name(with path) which matches the given pattern in buffer |
-| ClearDirectory |||
+| ClearDirectory | **Directory**: ||
 
 ### Test Data Service
 
@@ -67,26 +67,26 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| EncodeFileToBuffer |||
-| DecodeDataToFile |||
+| EncodeFileToBuffer | **InputFile**: <br> **BufferParamName**: ||
+| DecodeDataToFile | **Payload**: <br> **TargetFile**: ||
 | DeleteBuffer |||
 
 ### WireMock
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckMessage |||
-| ResetSession |||
+| CheckMessage | **Host**: <br> **API**: <br> **Message**: ||
+| ResetSession | **Host**: ||
 
 ### GreenMail
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckMail |||
-| CountMails |||
-| DeleteAllMessages |||
-| ListMails |||
-| SendMail |||
+| CheckMail | **host**: <br> **port**: <br> **user**: <br> **password**: <br> **expectedSubject**: <br> **expectedBody**: ||
+| CountMails | **host**: <br> **port**: <br> **user**: <br> **password**: ||
+| DeleteAllMessages | **host**: <br> **port**: <br> **user**: <br> **password**: ||
+| ListMails | **host**: <br> **port**: <br> **user**: <br> **password**: ||
+| SendMail | **relay**: <br> **to**: <br> **from**: <br> **subject**: <br> **body**: ||
 
 ### Logging
 
