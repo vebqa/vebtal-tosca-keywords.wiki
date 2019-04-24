@@ -98,4 +98,4 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| StartJava |||
+| StartJava | **Arguments**: <br> **Directory**: <br> **Path**: <br> **ExitCode**: <br> **StandardOutputFile**: <br> **TimeoutForExit**: <br> **WaitForExit**: <br>||
