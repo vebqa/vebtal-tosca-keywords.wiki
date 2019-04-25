@@ -52,7 +52,7 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| WaitForFile | **File**: path to File <br> **TimeOut**: ms to wait for file <br> **Interval**: ms | wait for a file to appear |
+| WaitForFile | **File**: Path to File <br> **TimeOut**: ms to wait for file <br> **Interval**: ms | Wait for a file to appear |
 | IdentifyFileWithPattern | **Path**: Folder path to File <br> **Pattern**: This parameter can contain a combination of valid literal path and wildcard (* and ?) characters <br> **Buffer**: Buffer Name | Save the file name(with path) which matches the given pattern in buffer |
 | ClearDirectory | **Directory**: Path to the directory | Delete all files in a directory |
 
@@ -69,7 +69,7 @@
 |------|------------|-------------|
 | EncodeFileToBuffer | **InputFile**: Path to input file <br> **BufferParamName**: Buffer name | Convert any file to a string with Base64 encoding and save to buffer |
 | DecodeDataToFile | **Payload**: Source of encoded file <br> **TargetFile**: path to save decoded file | Convert and save the Base64 encoded string to a corresponding file format |
-| DeleteBuffer |  | Deletes all values assigned in buffer |
+| DeleteBuffer | - | Deletes all values assigned in buffer |
 
 ### WireMock
 
