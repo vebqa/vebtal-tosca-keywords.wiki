@@ -82,17 +82,17 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckMail | **host**: <br> **port**: <br> **user**: <br> **password**: <br> **expectedSubject**: <br> **expectedBody**: |  |
-| CountMails | **host**: <br> **port**: <br> **user**: <br> **password**: |  |
-| DeleteAllMessages | **host**: <br> **port**: <br> **user**: <br> **password**: |  |
-| ListMails | **host**: <br> **port**: <br> **user**: <br> **password**: |  |
-| SendMail | **relay**: <br> **to**: <br> **from**: <br> **subject**: <br> **body**: |  |
+| CheckMail | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password <br> **expectedSubject**: expected mail subject <br> **expectedBody**: expected body in mail | Verify the Subject and Body of a specific mail |
+| CountMails | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password | Count number of mails in mailbox |
+| DeleteAllMessages | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: | Delete all mails in mailbox |
+| ListMails | **host**: Host name <br> **port**: Port number <br> **user**: <br> **password**: Password |  |
+| SendMail | **relay**: <br> **to**: receiver address <br> **from**: sender address <br> **subject**: email subject <br> **body**: email content/body |  |
 
 ### Logging
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| LogValue | **Value**: |  |
+| LogValue | **Value**: Buffer name | Display buffer value |
 
 ### Miscellaneous
 
