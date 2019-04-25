@@ -54,22 +54,22 @@
 |------|------------|-------------|
 | WaitForFile | **File**: path to File <br> **TimeOut**: ms to wait for file <br> **Interval**: ms | wait for a file to appear |
 | IdentifyFileWithPattern | **Path**: Folder path to File <br> **Pattern**: This parameter can contain a combination of valid literal path and wildcard (* and ?) characters <br> **Buffer**: Buffer Name | Save the file name(with path) which matches the given pattern in buffer |
-| ClearDirectory | **Directory**: |  |
+| ClearDirectory | **Directory**: Path to the directory | Delete all files in a directory |
 
 ### Test Data Service
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CreateRepository | **EndPoint**: Test Data Service URL <br> **Description**: Short description for the Repository <br> **Repository**: Name of Repository |  |
-| DeleteRepository | **EndPoint**: Test Data Service URL <br> **Repository**: Name of Repository |  |
+| CreateRepository | **EndPoint**: Test Data Service URL <br> **Description**: Short description for the Repository <br> **Repository**: Name of Repository | Create a new repository |
+| DeleteRepository | **EndPoint**: Test Data Service URL <br> **Repository**: Name of Repository | Delete a Repository |
 
 ### Buffer Management
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| EncodeFileToBuffer | **InputFile**: <br> **BufferParamName**: |  |
-| DecodeDataToFile | **Payload**: <br> **TargetFile**: |  |
-| DeleteBuffer |  |  |
+| EncodeFileToBuffer | **InputFile**: Path to input file <br> **BufferParamName**: Buffer name | Convert any file to a string with Base64 encoding and save to buffer |
+| DecodeDataToFile | **Payload**: Source of encoded file <br> **TargetFile**: path to save decoded file |  |
+| DeleteBuffer |  | Deletes all values assigned in buffer |
 
 ### WireMock
 
