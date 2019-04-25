@@ -60,8 +60,8 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CreateRepository | **EndPoint**: <br> **Description**: <br> **Repository**: |  |
-| DeleteRepository | **EndPoint**: <br> **Repository**: |  |
+| CreateRepository | **EndPoint**: Test Data Service URL <br> **Description**: Short description for the Repository <br> **Repository**: Name of Repository |  |
+| DeleteRepository | **EndPoint**: Test Data Service URL <br> **Repository**: Name of Repository |  |
 
 ### Buffer Management
 
