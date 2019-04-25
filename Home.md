@@ -68,7 +68,7 @@
 | Name | Attributes | Description |
 |------|------------|-------------|
 | EncodeFileToBuffer | **InputFile**: Path to input file <br> **BufferParamName**: Buffer name | Convert any file to a string with Base64 encoding and save to buffer |
-| DecodeDataToFile | **Payload**: Source of encoded file <br> **TargetFile**: path to save decoded file |  |
+| DecodeDataToFile | **Payload**: Source of encoded file <br> **TargetFile**: path to save decoded file | Convert and save the Base64 encoded string to a corresponding file format |
 | DeleteBuffer |  | Deletes all values assigned in buffer |
 
 ### WireMock
