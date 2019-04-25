@@ -34,7 +34,7 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| ICompExecute | **Command** <br> **Target** <br> **Value** | Please refer to  |
+| ICompExecute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-imagecompare/wiki/Commands |
 
 ### Msg-Outlook
 
