@@ -10,43 +10,43 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| SeleneseExecute | **Command**: <br> **Target**: <br> **Value**: |  |
+| SeleneseExecute | **Command** <br> **Target** <br> **Value** |  |
 
 ### PDF
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| PDFExecute | **Command**: <br> **Target**: <br> **Value**: |  |
+| PDFExecute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-pdf/wiki/Commands |
 
 ### TN3270
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| TN3270Execute | **Command**: <br> **Target**: <br> **Value**: |  |
+| TN3270Execute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-3270/wiki/Commands |
 
 ### TN5250
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| TNExecute | **Command**: <br> **Target**: <br> **Value**: |  |
+| TNExecute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-5250/wiki/Commands |
 
 ### Image Compare
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| ICompExecute | **Command**: <br> **Target**: <br> **Value**: |  |
+| ICompExecute | **Command** <br> **Target** <br> **Value** | Please refer to  |
 
 ### Msg-Outlook
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| MSGExecute | **Command**: <br> **Target**: <br> **Value**: |  |
+| MSGExecute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-msg/wiki/Commands |
 
 ### Test Data
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| TNTestData | **Command**: <br> **Target**: <br> **Value**: |  |
+| TNTestData | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vebqa/vebtal-testdata/wiki/Command |
 
 ### File Management
 
