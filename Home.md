@@ -75,18 +75,18 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckMessage | **Host**: <br> **API**: <br> **Message**: |  |
-| ResetSession | **Host**: |  |
+| CheckMessage | **Host**: Host/domain name <br> **API**: <br> **Message**: |  |
+| ResetSession | **Host**: Host/domain name |  |
 
 ### GreenMail
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckMail | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password <br> **expectedSubject**: expected mail subject <br> **expectedBody**: expected body in mail | Verify the Subject and Body of a specific mail |
-| CountMails | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password | Count number of mails in mailbox |
-| DeleteAllMessages | **host**: Host name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: | Delete all mails in mailbox |
-| ListMails | **host**: Host name <br> **port**: Port number <br> **user**: <br> **password**: Password |  |
-| SendMail | **relay**: <br> **to**: receiver address <br> **from**: sender address <br> **subject**: email subject <br> **body**: email content/body |  |
+| CheckMail | **host**: Host/Domain name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password <br> **expectedSubject**: expected mail subject <br> **expectedBody**: expected body in mail | Verify the Subject and Body of a specific mail |
+| CountMails | **host**: Host/Domain name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password | Count number of mails in mailbox |
+| DeleteAllMessages | **host**: Host/Domain name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password | Delete all mails in mailbox |
+| ListMails | **host**: Host/Domain name <br> **port**: Port number <br> **user**: User name/ID <br> **password**: Password | List all mails in mailbox |
+| SendMail | **relay**: SMTP Relay service <br> **to**: receiver address <br> **from**: sender address <br> **subject**: email subject <br> **body**: email content/body | Send a mail |
 
 ### Logging
 
