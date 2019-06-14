@@ -56,6 +56,13 @@
 | IdentifyFileWithPattern | **Path**: Folder path to File <br> **Pattern**: This parameter can contain a combination of valid literal path and wildcard (* and ?) characters <br> **Buffer**: Buffer Name | Save the file name(with path) which matches the given pattern in buffer |
 | ClearDirectory | **Directory**: Path to the directory | Delete all files in a directory |
 
+### Flat File
+
+| Name | Attributes | Description |
+|------|------------|-------------|
+| GetColumnNames | **FilePath**:  <br> **RowNumber**:  <br> **FixedLengths**:  |  |
+| GetColumnValue | **FilePath**:  <br> **FixedLengths**:  <br> **RefColName**:  <br> **TextInRefCol**:  <br> **ResColName**:  |  |
+
 ### Test Data Service
 
 | Name | Attributes | Description |
