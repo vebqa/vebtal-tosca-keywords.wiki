@@ -101,7 +101,7 @@
 |------|------------|-------------|
 | LogValue | **Value**: Buffer name | Display buffer value |
 
-### Miscellaneous
+### Others
 
 | Name | Attributes | Description |
 |------|------------|-------------|
