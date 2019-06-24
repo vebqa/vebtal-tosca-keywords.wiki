@@ -105,7 +105,7 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| CheckWorkingDays | **StartDate**: <br> **EndDate**: <br> **ExpectedDays**: <br> **ExpectedMaxDays**:  |  |
+| CheckWorkingDays | **StartDate**: Start date <br> **EndDate**: End date <br> **ExpectedDays**: Expected no. of working days between the given dates <br> **ExpectedMaxDays**: Expected no. of working days which may be greater than or equal to the actual | Calculates the no. of working days between the start & end dates, excluding saturdays, sundays, local holidays & no batch days. Either 'ExpectedDays' or 'ExpectedMaxDays' must be given. For now, this works only for 2019. |
 
 ### Others
 
