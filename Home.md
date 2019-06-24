@@ -101,6 +101,12 @@
 |------|------------|-------------|
 | LogValue | **Value**: Buffer name | Display buffer value |
 
+### Business related tasks
+
+| Name | Attributes | Description |
+|------|------------|-------------|
+| CheckWorkingDays | **StartDate**: <br> **EndDate**: <br> **ExpectedDays**: <br> **ExpectedMaxDays**:  |  |
+
 ### Others
 
 | Name | Attributes | Description |
