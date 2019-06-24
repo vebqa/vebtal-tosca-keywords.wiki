@@ -60,8 +60,8 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| GetColumnNames | **FilePath**:  <br> **RowNumber**:  <br> **FixedLengths**:  |  |
-| GetColumnValue | **FilePath**:  <br> **FixedLengths**:  <br> **RefColName**:  <br> **TextInRefCol**:  <br> **ResColName**:  |  |
+| GetColumnNames | **FilePath**: Path to File <br> **RowNumber**: Row which has the column names | Gets the list of column names from given row |
+| GetColumnValue | **FilePath**: Path to File <br> **RefColName**: Column name for the text to find <br> **TextInRefCol**: Text to find in reference column <br> **ResColName**: Resulting column name | Searches for a text in the reference column and gets the corresponding value from the resulting column |
 
 ### Test Data Service
 
