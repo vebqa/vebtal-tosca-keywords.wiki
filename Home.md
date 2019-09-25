@@ -10,7 +10,7 @@
 
 | Name | Attributes | Description |
 |------|------------|-------------|
-| SeleneseExecute | **Command** <br> **Target** <br> **Value** |  |
+| SeleneseExecute | **Command** <br> **Target** <br> **Value** | Please refer to https://github.com/vmi/selenese-runner-java/blob/master/docs/supported-command-list.txt |
 
 ### PDF
 
